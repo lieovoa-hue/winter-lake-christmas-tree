@@ -1,0 +1,12 @@
+name = "winter-lake"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "christmas-gifts"
+database_id = "<your-d1-database-id>"
+
+[vars]
+# 用于把访客 IP 变成不可逆哈希，请换成你自己的随机字符串
+CLIENT_SALT = "<random-client-salt>"

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-single/
+.wrangler/
+.admin-token
+cf_token.txt
+deploy.ps1
+*.log
+shots-*/
+.env
+.env.*
+*.local
+Thumbs.db
+.DS_Store
